@@ -8,9 +8,9 @@
 - 备注：参加过RoboMaster机器人比赛，并负责其中的视觉自瞄部分，该部分不是从头写的，而是在别人的开源项目上做改进，该项目是纯C++项目，用CMake构建，而且在双系统Ubuntu下进行开发，期间也用git进行项目管理。之所以想参加技术组，一是为了提升自己的工程能力，二是为了了解实际开发项目中到底需要完成哪些工作，为之后的实习打下基础。
 - GitHub：[https://github.com/Justin186](https://github.com/Justin186)
 - Pygame项目：
-![pygame](docs/img/pygame.png)
+![pygame](/docs/img/pygame.png)
 - Manim项目：
-![manim](docs/img/manim.png)
+![manim](/docs/img/manim.png)
 - 写过的静态网页项目：[https://github.com/Justin186/Digital-Information-Calendar](https://github.com/Justin186/Digital-Information-Calendar)
-![calendar](docs/img/calendar.png)
-- RM项目代码截图：![rm](docs/img/rm.png)
+![calendar](/docs/img/calendar.png)
+- RM项目代码截图：![rm](/docs/img/rm.png)
